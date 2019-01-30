@@ -250,11 +250,13 @@ If it returns `true`, you will need to request AppSide `landingURL`.
 - To view the new ads, you will need to re-acquire Native advertising by one of two APIs as the following.
 
   - When you start requesting a single Native Ad
+
     ```cpp
    GNSAdSDK::CCGNSNativeAdRequest::loadAds();
     ```
 
   - When you start requesting more than one Native Ad at once
+
     ```cpp
    GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
     ```
