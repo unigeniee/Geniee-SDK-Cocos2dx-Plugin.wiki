@@ -66,7 +66,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
   	度に複数の広告を取得したいとします。 ゾーンIDをカンマで区切って入力してください`,`
     
     ```
-    GNSAdSDK::CCGNSNativeAdRequest::initialize("1234567, 8956240, 1234643");
+    GNSAdSDK::CCGNSNativeAdRequest::initialize("1234567,8956240,1234643");
     ``` 
 4. `CCGNNativeAdRequestDelegate`インタフェースの実装クラスを設定します。  
 ネイティブ広告ロードイベントのは、インタフェースの実装クラス経由で通知されます。  
@@ -82,7 +82,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     GNSAdSDK::CCGNNativeAdRequest::loadAds();
     ```
     
-  - When you start requesting more than one Native Ad at once
+  - 度に複数のネイティブ広告をリクエストし始めたとき
 
 	```cpp
     GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
