@@ -82,7 +82,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     GNSAdSDK::CCGNNativeAdRequest::loadAds();
     ```
     
-  - 度に複数のネイティブ広告をリクエストし始めたとき
+  - 一度に複数のネイティブ広告をリクエストし始めたとき
 
 	```cpp
     GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
