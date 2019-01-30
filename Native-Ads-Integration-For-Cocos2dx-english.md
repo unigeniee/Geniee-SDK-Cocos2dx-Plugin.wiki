@@ -252,11 +252,11 @@ If it returns `true`, you will need to request AppSide `landingURL`.
   - When you start requesting a single Native Ad
 
     ```cpp
-   GNSAdSDK::CCGNSNativeAdRequest::loadAds();
+    GNSAdSDK::CCGNSNativeAdRequest::loadAds();
     ```
 
   - When you start requesting more than one Native Ad at once
 
     ```cpp
-   GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
+    GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
     ```
