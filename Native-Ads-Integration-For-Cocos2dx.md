@@ -84,7 +84,7 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
     
   - 複数のネイティブ広告をリクエストするとき
 
-	```cpp
+    ```cpp
     GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
     ```
 
@@ -250,9 +250,10 @@ iOS ネイティブ広告配信には、下記クラスを使用します。
 - 新しい広告を表示するには、次の2つのAPIのいずれかを使用してネイティブ広告を再取得する必要があります。
   - 1つのネイティブ広告をリクエストするとき
     ```cpp
-   GNSAdSDK::CCGNNativeAdRequest::loadAds();
+    GNSAdSDK::CCGNNativeAdRequest::loadAds();
     ```
+
   - 複数のネイティブ広告をリクエストするとき
     ```cpp
-   GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
+    GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
     ```
