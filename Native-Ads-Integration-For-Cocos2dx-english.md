@@ -68,7 +68,7 @@ Initialize SDK with the global App.
 
     If you want to get multiple ads at once. Please input your zone IDs sepeparated by a commas `,`
   	```
-  	GNSAdSDK::CCGNSNativeAdRequest::initialize("1234567, 8956240, 1234643");
+  	GNSAdSDK::CCGNSNativeAdRequest::initialize("1234567,8956240,1234643");
   	```
 
 4. Set Implementation class of `CCGNSNativeAdRequestDelegate` interface  
