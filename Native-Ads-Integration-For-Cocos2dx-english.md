@@ -80,13 +80,13 @@ Set the implementation variables of `CCGNSNativeAdRequestDelegate` interface.
     ```
 
 5. Load NativeAds
-  - When you start requesting a single Native Ad
+- When you start requesting a single Native Ad
 
     ```cpp
     GNSAdSDK::CCGNSNativeAdRequest::loadAds();
     ```
     
-  - When you start requesting more than one Native Ad at once
+- When you start requesting more than one Native Ad at once
     ```cpp
     GNSAdSDK::CCGNSNativeAdRequest::multiLoadAds();
     ```
